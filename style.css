@@ -113,7 +113,7 @@ button {
             rgba(0, 0, 0, 0.58),
             rgba(0, 0, 0, 0.10)
         ),
-        url("images/hero.jpg");
+        url("img/hero.jpg");
     background-size: cover;
     background-position: center;
 }
@@ -314,7 +314,7 @@ button {
             rgba(0, 0, 0, 0.20),
             rgba(0, 0, 0, 0.35)
         ),
-        url("images/collection.jpg");
+        url("img/collection.jpg");
     background-size: cover;
     background-position: center;
     display: flex;
