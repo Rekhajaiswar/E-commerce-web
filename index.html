@@ -1,923 +1,32 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>LUMIÈRE — Timeless Jewellery</title>
+    <title>ZYVARAE — Timeless Jewellery</title>
 
-    <meta
-        name="description"
-        content="Discover timeless jewellery crafted for unforgettable moments."
-    >
+    <meta name="description" content="Discover timeless jewellery crafted for unforgettable moments by ZYVARAE.">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
-        rel="stylesheet"
-    >
-
-    <style>
-
-        /* ========================================
-           RESET
-        ======================================== */
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: "Inter", sans-serif;
-            color: #1c1c1c;
-            background: #faf8f5;
-        }
-
-        img {
-            width: 100%;
-            display: block;
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-
-        button {
-            font-family: inherit;
-        }
-
-
-        /* ========================================
-           VARIABLES
-        ======================================== */
-
-        :root {
-            --black: #1c1c1c;
-            --dark: #292929;
-            --gold: #b08d57;
-            --cream: #faf8f5;
-            --light: #f1eee8;
-            --white: #ffffff;
-            --border: #dedbd5;
-        }
-
-
-        /* ========================================
-           ANNOUNCEMENT BAR
-        ======================================== */
-
-        .announcement {
-            height: 36px;
-            background: var(--black);
-            color: white;
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            font-size: 11px;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-        }
-
-
-        /* ========================================
-           NAVBAR
-        ======================================== */
-
-        .navbar {
-            height: 82px;
-            background: rgba(250, 248, 245, 0.96);
-
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-
-            padding: 0 6%;
-
-            border-bottom: 1px solid rgba(0, 0, 0, 0.08);
-
-            position: relative;
-            z-index: 10;
-        }
-
-        .logo {
-            font-family: "Cormorant Garamond", serif;
-            font-size: 32px;
-            letter-spacing: 6px;
-            font-weight: 600;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 35px;
-            align-items: center;
-        }
-
-        .nav-links a {
-            font-size: 12px;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-
-            transition: color 0.3s ease;
-        }
-
-        .nav-links a:hover {
-            color: var(--gold);
-        }
-
-        .nav-icons {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-        }
-
-        .icon {
-            font-size: 20px;
-            cursor: pointer;
-        }
-
-
-        /* ========================================
-           HERO
-        ======================================== */
-
-        .hero {
-            min-height: calc(100vh - 118px);
-
-            position: relative;
-
-            display: flex;
-            align-items: center;
-
-            background-image:
-                linear-gradient(
-                    90deg,
-                    rgba(0,0,0,0.58),
-                    rgba(0,0,0,0.10)
-                ),
-                url("images/hero.jpg");
-
-            background-size: cover;
-            background-position: center;
-        }
-
-        .hero-content {
-            width: 600px;
-            color: white;
-
-            margin-left: 8%;
-        }
-
-        .hero-small {
-            font-size: 12px;
-            text-transform: uppercase;
-            letter-spacing: 5px;
-
-            margin-bottom: 22px;
-        }
-
-        .hero h1 {
-            font-family: "Cormorant Garamond", serif;
-
-            font-size: clamp(60px, 7vw, 105px);
-
-            line-height: 0.9;
-
-            font-weight: 500;
-
-            margin-bottom: 28px;
-        }
-
-        .hero p {
-            max-width: 430px;
-
-            font-size: 15px;
-            line-height: 1.8;
-
-            font-weight: 300;
-
-            margin-bottom: 35px;
-        }
-
-        .btn {
-            display: inline-flex;
-
-            padding: 15px 30px;
-
-            background: white;
-            color: var(--black);
-
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-
-            border: 1px solid white;
-
-            transition: all 0.3s ease;
-        }
-
-        .btn:hover {
-            background: transparent;
-            color: white;
-        }
-
-
-        /* ========================================
-           SECTION COMMON
-        ======================================== */
-
-        .section {
-            padding: 100px 6%;
-        }
-
-        .section-header {
-            text-align: center;
-            margin-bottom: 55px;
-        }
-
-        .section-label {
-            color: var(--gold);
-
-            font-size: 11px;
-            text-transform: uppercase;
-
-            letter-spacing: 4px;
-
-            margin-bottom: 12px;
-        }
-
-        .section-title {
-            font-family: "Cormorant Garamond", serif;
-
-            font-size: 52px;
-            font-weight: 500;
-        }
-
-
-        /* ========================================
-           CATEGORIES
-        ======================================== */
-
-        .categories {
-            display: grid;
-
-            grid-template-columns:
-                repeat(4, 1fr);
-
-            gap: 20px;
-        }
-
-        .category {
-            position: relative;
-            overflow: hidden;
-
-            height: 420px;
-
-            background: #ddd;
-        }
-
-        .category img {
-            height: 100%;
-            object-fit: cover;
-
-            transition: transform 0.6s ease;
-        }
-
-        .category:hover img {
-            transform: scale(1.05);
-        }
-
-        .category-overlay {
-            position: absolute;
-
-            inset: 0;
-
-            display: flex;
-            align-items: flex-end;
-
-            padding: 30px;
-
-            background:
-                linear-gradient(
-                    transparent 45%,
-                    rgba(0,0,0,0.65)
-                );
-
-            color: white;
-        }
-
-        .category-name {
-            font-family: "Cormorant Garamond", serif;
-            font-size: 32px;
-        }
-
-
-        /* ========================================
-           PRODUCTS
-        ======================================== */
-
-        .products {
-            display: grid;
-
-            grid-template-columns:
-                repeat(4, 1fr);
-
-            gap: 25px;
-        }
-
-        .product {
-            position: relative;
-        }
-
-        .product-image {
-            position: relative;
-
-            background: #f0ede7;
-
-            aspect-ratio: 0.82;
-
-            overflow: hidden;
-        }
-
-        .product-image img {
-            height: 100%;
-            object-fit: cover;
-
-            transition: transform 0.5s ease;
-        }
-
-        .product:hover .product-image img {
-            transform: scale(1.04);
-        }
-
-        .product-badge {
-            position: absolute;
-
-            top: 15px;
-            left: 15px;
-
-            background: white;
-
-            padding: 7px 11px;
-
-            font-size: 9px;
-            text-transform: uppercase;
-
-            letter-spacing: 1.5px;
-        }
-
-        .wishlist {
-            position: absolute;
-
-            right: 15px;
-            top: 15px;
-
-            width: 36px;
-            height: 36px;
-
-            border-radius: 50%;
-
-            border: none;
-
-            background: white;
-
-            cursor: pointer;
-
-            font-size: 17px;
-        }
-
-        .product-info {
-            padding: 18px 2px 0;
-        }
-
-        .product-category {
-            font-size: 10px;
-
-            text-transform: uppercase;
-
-            letter-spacing: 2px;
-
-            color: #888;
-
-            margin-bottom: 7px;
-        }
-
-        .product-name {
-            font-family: "Cormorant Garamond", serif;
-
-            font-size: 24px;
-
-            margin-bottom: 7px;
-        }
-
-        .product-price {
-            font-size: 13px;
-            font-weight: 500;
-        }
-
-
-        /* ========================================
-           COLLECTION BANNER
-        ======================================== */
-
-        .collection {
-            min-height: 650px;
-
-            position: relative;
-
-            background-image:
-                linear-gradient(
-                    rgba(0,0,0,0.20),
-                    rgba(0,0,0,0.35)
-                ),
-                url("images/collection.jpg");
-
-            background-size: cover;
-            background-position: center;
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            text-align: center;
-
-            color: white;
-        }
-
-        .collection-content {
-            max-width: 600px;
-        }
-
-        .collection h2 {
-            font-family: "Cormorant Garamond", serif;
-
-            font-size: clamp(55px, 6vw, 90px);
-
-            line-height: 0.95;
-
-            font-weight: 500;
-
-            margin-bottom: 25px;
-        }
-
-        .collection p {
-            font-size: 14px;
-
-            line-height: 1.8;
-
-            margin-bottom: 30px;
-        }
-
-
-        /* ========================================
-           BENEFITS
-        ======================================== */
-
-        .benefits {
-            display: grid;
-
-            grid-template-columns:
-                repeat(4, 1fr);
-
-            border-top: 1px solid var(--border);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .benefit {
-            text-align: center;
-
-            padding: 45px 20px;
-
-            border-right: 1px solid var(--border);
-        }
-
-        .benefit:last-child {
-            border-right: none;
-        }
-
-        .benefit-icon {
-            font-size: 27px;
-
-            margin-bottom: 15px;
-        }
-
-        .benefit h3 {
-            font-family: "Cormorant Garamond", serif;
-
-            font-size: 23px;
-
-            margin-bottom: 8px;
-        }
-
-        .benefit p {
-            color: #777;
-
-            font-size: 11px;
-        }
-
-
-        /* ========================================
-           REVIEWS
-        ======================================== */
-
-        .reviews {
-            display: grid;
-
-            grid-template-columns:
-                repeat(3, 1fr);
-
-            gap: 25px;
-        }
-
-        .review {
-            background: white;
-
-            padding: 40px;
-
-            text-align: center;
-        }
-
-        .stars {
-            color: var(--gold);
-
-            letter-spacing: 4px;
-
-            margin-bottom: 20px;
-        }
-
-        .review-text {
-            font-family: "Cormorant Garamond", serif;
-
-            font-size: 22px;
-
-            line-height: 1.5;
-
-            margin-bottom: 25px;
-        }
-
-        .review-author {
-            font-size: 10px;
-
-            text-transform: uppercase;
-
-            letter-spacing: 2px;
-
-            color: #777;
-        }
-
-
-        /* ========================================
-           NEWSLETTER
-        ======================================== */
-
-        .newsletter {
-            background: var(--light);
-
-            text-align: center;
-
-            padding: 90px 20px;
-        }
-
-        .newsletter h2 {
-            font-family: "Cormorant Garamond", serif;
-
-            font-size: 55px;
-
-            font-weight: 500;
-
-            margin-bottom: 12px;
-        }
-
-        .newsletter p {
-            color: #666;
-
-            font-size: 13px;
-
-            margin-bottom: 30px;
-        }
-
-        .newsletter-form {
-            max-width: 500px;
-
-            margin: auto;
-
-            display: flex;
-        }
-
-        .newsletter-form input {
-            flex: 1;
-
-            height: 50px;
-
-            border: 1px solid #ccc;
-
-            padding: 0 18px;
-
-            background: white;
-
-            outline: none;
-        }
-
-        .newsletter-form button {
-            width: 140px;
-
-            border: none;
-
-            background: var(--black);
-
-            color: white;
-
-            text-transform: uppercase;
-
-            letter-spacing: 1.5px;
-
-            font-size: 10px;
-
-            cursor: pointer;
-        }
-
-
-        /* ========================================
-           FOOTER
-        ======================================== */
-
-        footer {
-            background: var(--black);
-
-            color: white;
-
-            padding: 70px 6% 30px;
-        }
-
-        .footer-grid {
-            display: grid;
-
-            grid-template-columns:
-                2fr 1fr 1fr 1fr;
-
-            gap: 50px;
-
-            padding-bottom: 50px;
-        }
-
-        .footer-logo {
-            font-family: "Cormorant Garamond", serif;
-
-            font-size: 35px;
-
-            letter-spacing: 5px;
-
-            margin-bottom: 20px;
-        }
-
-        .footer-about {
-            color: #aaa;
-
-            max-width: 300px;
-
-            font-size: 12px;
-
-            line-height: 1.8;
-        }
-
-        .footer-column h4 {
-            font-size: 10px;
-
-            text-transform: uppercase;
-
-            letter-spacing: 2px;
-
-            margin-bottom: 22px;
-        }
-
-        .footer-column a {
-            display: block;
-
-            color: #aaa;
-
-            font-size: 12px;
-
-            margin-bottom: 12px;
-
-            transition: color 0.3s;
-        }
-
-        .footer-column a:hover {
-            color: white;
-        }
-
-        .copyright {
-            border-top: 1px solid #333;
-
-            padding-top: 25px;
-
-            color: #777;
-
-            font-size: 10px;
-
-            text-align: center;
-        }
-
-
-        /* ========================================
-           RESPONSIVE
-        ======================================== */
-
-        @media (max-width: 900px) {
-
-            .nav-links {
-                display: none;
-            }
-
-            .hero-content {
-                margin-left: 6%;
-                margin-right: 6%;
-            }
-
-            .categories {
-                grid-template-columns:
-                    repeat(2, 1fr);
-            }
-
-            .products {
-                grid-template-columns:
-                    repeat(2, 1fr);
-            }
-
-            .benefits {
-                grid-template-columns:
-                    repeat(2, 1fr);
-            }
-
-            .benefit:nth-child(2) {
-                border-right: none;
-            }
-
-            .benefit:nth-child(-n+2) {
-                border-bottom: 1px solid var(--border);
-            }
-
-            .reviews {
-                grid-template-columns: 1fr;
-            }
-
-            .footer-grid {
-                grid-template-columns:
-                    repeat(2, 1fr);
-            }
-        }
-
-
-        @media (max-width: 600px) {
-
-            .announcement {
-                font-size: 8px;
-                letter-spacing: 1px;
-            }
-
-            .navbar {
-                height: 70px;
-                padding: 0 5%;
-            }
-
-            .logo {
-                font-size: 25px;
-                letter-spacing: 4px;
-            }
-
-            .nav-icons {
-                gap: 12px;
-            }
-
-            .hero {
-                min-height: 650px;
-
-                background-position: 65% center;
-            }
-
-            .hero-content {
-                margin-left: 7%;
-            }
-
-            .hero h1 {
-                font-size: 65px;
-            }
-
-            .hero p {
-                font-size: 13px;
-            }
-
-            .section {
-                padding: 70px 5%;
-            }
-
-            .section-title {
-                font-size: 42px;
-            }
-
-            .categories {
-                grid-template-columns: 1fr 1fr;
-
-                gap: 10px;
-            }
-
-            .category {
-                height: 250px;
-            }
-
-            .category-name {
-                font-size: 24px;
-            }
-
-            .products {
-                gap: 12px;
-            }
-
-            .product-name {
-                font-size: 20px;
-            }
-
-            .product-price {
-                font-size: 12px;
-            }
-
-            .collection {
-                min-height: 500px;
-            }
-
-            .collection h2 {
-                font-size: 55px;
-            }
-
-            .benefits {
-                grid-template-columns: 1fr 1fr;
-            }
-
-            .benefit {
-                padding: 30px 10px;
-            }
-
-            .newsletter h2 {
-                font-size: 43px;
-            }
-
-            .newsletter-form {
-                flex-direction: column;
-                gap: 10px;
-            }
-
-            .newsletter-form input,
-            .newsletter-form button {
-                width: 100%;
-            }
-
-            .footer-grid {
-                grid-template-columns: 1fr 1fr;
-
-                gap: 35px;
-            }
-
-            .footer-about {
-                grid-column: 1 / -1;
-            }
-        }
-
-    </style>
 </head>
-
 
 <body>
 
-
-    <!-- ========================================
-         ANNOUNCEMENT
-    ========================================= -->
-
+    <!-- ANNOUNCEMENT -->
     <div class="announcement">
         Free shipping on orders above ₹999
     </div>
 
-
-    <!-- ========================================
-         NAVBAR
-    ========================================= -->
-
+    <!-- NAVBAR -->
     <nav class="navbar">
-
-        <a href="#" class="logo">
-            LUMIÈRE
-        </a>
+        <a href="#" class="logo">ZYVARAE</a>
 
         <div class="nav-links">
             <a href="#">Shop</a>
@@ -931,514 +40,215 @@
             <span class="icon">♡</span>
             <span class="icon">🛍</span>
         </div>
-
     </nav>
 
-
-    <!-- ========================================
-         HERO
-    ========================================= -->
-
+    <!-- HERO -->
     <section class="hero">
-
         <div class="hero-content">
+            <div class="hero-small">The new collection</div>
 
-            <div class="hero-small">
-                The new collection
-            </div>
-
-            <h1>
-                Timeless<br>
-                Elegance
-            </h1>
+            <h1>Timeless<br>Elegance</h1>
 
             <p>
                 Discover jewellery designed to become
                 part of your most unforgettable moments.
             </p>
 
-            <a href="#products" class="btn">
-                Shop Collection
-            </a>
-
+            <a href="#products" class="btn">Shop Collection</a>
         </div>
-
     </section>
 
-
-    <!-- ========================================
-         CATEGORIES
-    ========================================= -->
-
+    <!-- CATEGORIES -->
     <section class="section">
-
         <div class="section-header">
-
-            <div class="section-label">
-                Explore
-            </div>
-
-            <h2 class="section-title">
-                Shop By Category
-            </h2>
-
+            <div class="section-label">Explore</div>
+            <h2 class="section-title">Shop By Category</h2>
         </div>
-
 
         <div class="categories">
-
             <a href="#" class="category">
-
-                <img
-                    src="images/ring.jpg"
-                    alt="Gold Rings"
-                >
-
+                <img src="img/bracelet.jpg" alt="Gold Rings">
                 <div class="category-overlay">
-                    <div class="category-name">
-                        Rings
-                    </div>
+                    <div class="category-name">Rings</div>
                 </div>
-
             </a>
 
-
             <a href="#" class="category">
-
-                <img
-                    src="images/necklace.jpg6.jpeg"
-                    alt="Luxury Necklaces"
-                >
-
+                <img src="img/necklace.jpg6.jpeg" alt="Luxury Necklaces">
                 <div class="category-overlay">
-                    <div class="category-name">
-                        Necklaces
-                    </div>
+                    <div class="category-name">Necklaces</div>
                 </div>
-
             </a>
 
-
             <a href="#" class="category">
-
-                <img
-                    src="images/earrings.jpg"
-                    alt="Gold Earrings"
-                >
-
+                <img src="img/earrings.jpg" alt="Gold Earrings">
                 <div class="category-overlay">
-                    <div class="category-name">
-                        Earrings
-                    </div>
+                    <div class="category-name">Earrings</div>
                 </div>
-
             </a>
 
-
             <a href="#" class="category">
-
-                <img
-                    src="images/bracelet.jpg"
-                    alt="Luxury Bracelets"
-                >
-
+                <img src="img/bracelet.jpg" alt="Luxury Bracelets">
                 <div class="category-overlay">
-                    <div class="category-name">
-                        Bracelets
-                    </div>
+                    <div class="category-name">Bracelets</div>
                 </div>
-
             </a>
-
         </div>
-
     </section>
 
-
-    <!-- ========================================
-         NEW ARRIVALS
-    ========================================= -->
-
+    <!-- NEW ARRIVALS -->
     <section class="section" id="products">
-
         <div class="section-header">
-
-            <div class="section-label">
-                Just Arrived
-            </div>
-
-            <h2 class="section-title">
-                New Arrivals
-            </h2>
-
+            <div class="section-label">Just Arrived</div>
+            <h2 class="section-title">New Arrivals</h2>
         </div>
-
 
         <div class="products">
 
-
-            <!-- PRODUCT 1 -->
-
             <article class="product">
-
                 <div class="product-image">
-
-                    <span class="product-badge">
-                        New
-                    </span>
-
-                    <button class="wishlist">
-                        ♡
-                    </button>
-
-                    <img
-                        src="images/product-1.jpg"
-                        alt="Aurora Gold Ring"
-                    >
-
+                    <span class="product-badge">New</span>
+                    <button class="wishlist">♡</button>
+                    <img src="img/product-1.jpg" alt="Aurora Gold Ring">
                 </div>
 
                 <div class="product-info">
-
-                    <div class="product-category">
-                        Rings
-                    </div>
-
-                    <h3 class="product-name">
-                        Aurora Gold Ring
-                    </h3>
-
-                    <div class="product-price">
-                        ₹8,999
-                    </div>
-
+                    <div class="product-category">Rings</div>
+                    <h3 class="product-name">Aurora Gold Ring</h3>
+                    <div class="product-price">₹8,999</div>
                 </div>
-
             </article>
 
-
-            <!-- PRODUCT 2 -->
-
             <article class="product">
-
                 <div class="product-image">
-
-                    <span class="product-badge">
-                        Bestseller
-                    </span>
-
-                    <button class="wishlist">
-                        ♡
-                    </button>
-
-                    <img
-                        src="images/necklace.jpg6.jpeg"
-                        alt="Celeste Diamond Necklace"
-                    >
-
+                    <span class="product-badge">Bestseller</span>
+                    <button class="wishlist">♡</button>
+                    <img src="img/necklace.jpg6.jpeg" alt="Celeste Diamond Necklace">
                 </div>
 
                 <div class="product-info">
-
-                    <div class="product-category">
-                        Necklaces
-                    </div>
-
-                    <h3 class="product-name">
-                        Celeste Necklace
-                    </h3>
-
-                    <div class="product-price">
-                        ₹18,999
-                    </div>
-
+                    <div class="product-category">Necklaces</div>
+                    <h3 class="product-name">Celeste Necklace</h3>
+                    <div class="product-price">₹18,999</div>
                 </div>
-
             </article>
 
-
-            <!-- PRODUCT 3 -->
-
             <article class="product">
-
                 <div class="product-image">
-
-                    <button class="wishlist">
-                        ♡
-                    </button>
-
-                    <img
-                        src="images/earrings.jpg"
-                        alt="Pearl Drop Earrings"
-                    >
-
+                    <button class="wishlist">♡</button>
+                    <img src="img/earrings.jpg" alt="Pearl Drop Earrings">
                 </div>
 
                 <div class="product-info">
-
-                    <div class="product-category">
-                        Earrings
-                    </div>
-
-                    <h3 class="product-name">
-                        Pearl Drop Earrings
-                    </h3>
-
-                    <div class="product-price">
-                        ₹5,999
-                    </div>
-
+                    <div class="product-category">Earrings</div>
+                    <h3 class="product-name">Pearl Drop Earrings</h3>
+                    <div class="product-price">₹5,999</div>
                 </div>
-
             </article>
 
-
-            <!-- PRODUCT 4 -->
-
             <article class="product">
-
                 <div class="product-image">
-
-                    <span class="product-badge">
-                        New
-                    </span>
-
-                    <button class="wishlist">
-                        ♡
-                    </button>
-
-                    <img
-                        src="images/bracelet.jpg"
-                        alt="Sienna Gold Bracelet"
-                    >
-
+                    <span class="product-badge">New</span>
+                    <button class="wishlist">♡</button>
+                    <img src="img/bracelet.jpg" alt="Sienna Gold Bracelet">
                 </div>
 
                 <div class="product-info">
-
-                    <div class="product-category">
-                        Bracelets
-                    </div>
-
-                    <h3 class="product-name">
-                        Sienna Bracelet
-                    </h3>
-
-                    <div class="product-price">
-                        ₹7,499
-                    </div>
-
+                    <div class="product-category">Bracelets</div>
+                    <h3 class="product-name">Sienna Bracelet</h3>
+                    <div class="product-price">₹7,499</div>
                 </div>
-
             </article>
 
         </div>
-
     </section>
 
-
-    <!-- ========================================
-         COLLECTION
-    ========================================= -->
-
+    <!-- COLLECTION -->
     <section class="collection">
-
         <div class="collection-content">
+            <div class="section-label">The Signature Collection</div>
 
-            <div class="section-label">
-                The Signature Collection
-            </div>
-
-            <h2>
-                The Art Of<br>
-                Timeless Beauty
-            </h2>
+            <h2>The Art Of<br>Timeless Beauty</h2>
 
             <p>
                 Crafted with intention. Designed to last.
-                Discover our signature collection of
-                refined jewellery.
+                Discover our signature collection of refined jewellery.
             </p>
 
-            <a href="#" class="btn">
-                Discover Collection
-            </a>
-
+            <a href="#" class="btn">Discover Collection</a>
         </div>
-
     </section>
 
-
-    <!-- ========================================
-         BENEFITS
-    ========================================= -->
-
+    <!-- BENEFITS -->
     <section class="section">
-
         <div class="benefits">
 
             <div class="benefit">
-
-                <div class="benefit-icon">
-                    ✦
-                </div>
-
-                <h3>
-                    Certified Jewellery
-                </h3>
-
-                <p>
-                    Quality you can trust
-                </p>
-
+                <div class="benefit-icon">✦</div>
+                <h3>Certified Jewellery</h3>
+                <p>Quality you can trust</p>
             </div>
 
-
             <div class="benefit">
-
-                <div class="benefit-icon">
-                    ♢
-                </div>
-
-                <h3>
-                    Secure Payments
-                </h3>
-
-                <p>
-                    Safe & encrypted checkout
-                </p>
-
+                <div class="benefit-icon">♢</div>
+                <h3>Secure Payments</h3>
+                <p>Safe & encrypted checkout</p>
             </div>
 
-
             <div class="benefit">
-
-                <div class="benefit-icon">
-                    ↺
-                </div>
-
-                <h3>
-                    Easy Returns
-                </h3>
-
-                <p>
-                    Simple return experience
-                </p>
-
+                <div class="benefit-icon">↺</div>
+                <h3>Easy Returns</h3>
+                <p>Simple return experience</p>
             </div>
 
-
             <div class="benefit">
-
-                <div class="benefit-icon">
-                    ♧
-                </div>
-
-                <h3>
-                    Fast Delivery
-                </h3>
-
-                <p>
-                    Delivered with care
-                </p>
-
+                <div class="benefit-icon">♧</div>
+                <h3>Fast Delivery</h3>
+                <p>Delivered with care</p>
             </div>
 
         </div>
-
     </section>
 
-
-    <!-- ========================================
-         REVIEWS
-    ========================================= -->
-
+    <!-- REVIEWS -->
     <section class="section">
-
         <div class="section-header">
-
-            <div class="section-label">
-                Customer Stories
-            </div>
-
-            <h2 class="section-title">
-                Loved By You
-            </h2>
-
+            <div class="section-label">Customer Stories</div>
+            <h2 class="section-title">Loved By You</h2>
         </div>
-
 
         <div class="reviews">
 
-
             <div class="review">
-
-                <div class="stars">
-                    ★★★★★
-                </div>
-
+                <div class="stars">★★★★★</div>
                 <div class="review-text">
-                    “Absolutely beautiful. The ring
-                    looks even more stunning in person.”
+                    “Absolutely beautiful. The ring looks even more stunning in person.”
                 </div>
-
-                <div class="review-author">
-                    — Ananya
-                </div>
-
+                <div class="review-author">— Ananya</div>
             </div>
 
-
             <div class="review">
-
-                <div class="stars">
-                    ★★★★★
-                </div>
-
+                <div class="stars">★★★★★</div>
                 <div class="review-text">
-                    “Elegant packaging, beautiful
-                    craftsmanship and amazing quality.”
+                    “Elegant packaging, beautiful craftsmanship and amazing quality.”
                 </div>
-
-                <div class="review-author">
-                    — Riya
-                </div>
-
+                <div class="review-author">— Riya</div>
             </div>
 
-
             <div class="review">
-
-                <div class="stars">
-                    ★★★★★
-                </div>
-
+                <div class="stars">★★★★★</div>
                 <div class="review-text">
-                    “My necklace has become my
-                    favourite everyday piece.”
+                    “My necklace has become my favourite everyday piece.”
                 </div>
-
-                <div class="review-author">
-                    — Meera
-                </div>
-
+                <div class="review-author">— Meera</div>
             </div>
-
 
         </div>
-
     </section>
 
-
-    <!-- ========================================
-         NEWSLETTER
-    ========================================= -->
-
+    <!-- NEWSLETTER -->
     <section class="newsletter">
-
-        <h2>
-            Stay In The Know
-        </h2>
+        <h2>Stay In The Know</h2>
 
         <p>
             Be the first to discover new collections,
@@ -1446,131 +256,53 @@
         </p>
 
         <form class="newsletter-form">
-
-            <input
-                type="email"
-                placeholder="Your email address"
-            >
-
-            <button type="submit">
-                Subscribe
-            </button>
-
+            <input type="email" placeholder="Your email address">
+            <button type="submit">Subscribe</button>
         </form>
-
     </section>
 
-
-    <!-- ========================================
-         FOOTER
-    ========================================= -->
-
+    <!-- FOOTER -->
     <footer>
-
         <div class="footer-grid">
 
-
             <div class="footer-about">
-
-                <div class="footer-logo">
-                    LUMIÈRE
-                </div>
-
+                <div class="footer-logo">ZYVARAE</div>
                 <p class="footer-about">
-                    Timeless jewellery for modern
-                    moments. Crafted with care,
-                    designed to be cherished.
+                    Timeless jewellery for modern moments.
+                    Crafted with care, designed to be cherished.
                 </p>
-
             </div>
-
 
             <div class="footer-column">
-
-                <h4>
-                    Shop
-                </h4>
-
-                <a href="#">
-                    Rings
-                </a>
-
-                <a href="#">
-                    Necklaces
-                </a>
-
-                <a href="#">
-                    Earrings
-                </a>
-
-                <a href="#">
-                    Bracelets
-                </a>
-
+                <h4>Shop</h4>
+                <a href="#">Rings</a>
+                <a href="#">Necklaces</a>
+                <a href="#">Earrings</a>
+                <a href="#">Bracelets</a>
             </div>
-
 
             <div class="footer-column">
-
-                <h4>
-                    About
-                </h4>
-
-                <a href="#">
-                    Our Story
-                </a>
-
-                <a href="#">
-                    Craftsmanship
-                </a>
-
-                <a href="#">
-                    Journal
-                </a>
-
-                <a href="#">
-                    Contact
-                </a>
-
+                <h4>About</h4>
+                <a href="#">Our Story</a>
+                <a href="#">Craftsmanship</a>
+                <a href="#">Journal</a>
+                <a href="#">Contact</a>
             </div>
-
 
             <div class="footer-column">
-
-                <h4>
-                    Help
-                </h4>
-
-                <a href="#">
-                    Shipping
-                </a>
-
-                <a href="#">
-                    Returns
-                </a>
-
-                <a href="#">
-                    FAQs
-                </a>
-
-                <a href="#">
-                    Size Guide
-                </a>
-
+                <h4>Help</h4>
+                <a href="#">Shipping</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQs</a>
+                <a href="#">Size Guide</a>
             </div>
-
 
         </div>
-
 
         <div class="copyright">
-
-            © 2026 LUMIÈRE. All rights reserved.
-
+            © 2026 ZYVARAE. All rights reserved.
         </div>
-
     </footer>
-
 
 </body>
 </html>
