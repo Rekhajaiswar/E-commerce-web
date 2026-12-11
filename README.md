@@ -21,5 +21,4 @@ A simple and elegant jewellery website built using HTML and CSS.
 2. Open the project folder.
 3. Open `index.html` in your browser.
 
-## Author
-ZYVARAE
+
